@@ -39,4 +39,8 @@ Entregables:
 ## Diagrama de Gantt con las actividades del Proyecto
 
 ## Roles de los Integrantes del Proyecto
-#### Mario Márquez
+#### Erick Giovanni Guzmán Sierra -
+#### Víctor Emmanuel Guerra Aguado - 
+#### Mario Alejandro Márquez Montes - 
+#### Sebastian Salazar Villanueva -
+#### Marco Antonio Torres Escárcega -
