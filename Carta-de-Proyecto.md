@@ -4,4 +4,6 @@
 
 ## Problema que Soluciona
 
-## Políticas del Equipo  
+## Fechas de Inicio y Fin de Proyecto
+Fecha de Inicio: 02 de Noviembre del 2021
+Fecha de Fin: 29 de Noviembre del 2021
