@@ -1,4 +1,4 @@
-Documents made during the phase of project planning.
+Documentor de la fase de Planeación.
 
 
 * [Carta de Equipo](https://github.com/Victor-Guerra/SitatyrChatApp/wiki/Carta-de-Equipo)  
