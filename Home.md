@@ -1,3 +1,4 @@
-Welcome to the SitatyrChatApp wiki!
+# SitatyrChatApp wiki.  
 
-xd
+### Index  
+* [Planning Phase Documents](https://github.com/Victor-Guerra/SitatyrChatApp/wiki/Planning-Documents)
