@@ -1,4 +1,5 @@
 #  Sitatyr 
+Integrantes del Equipo
 Erick Giovanni Guzmán Sierra - A01566171  
 Víctor Emmanuel Guerra Aguado - A01568075  
 Mario Alejandro Márquez Montes - A01566608  
