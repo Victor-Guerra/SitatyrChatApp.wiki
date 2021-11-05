@@ -1,4 +1,4 @@
 # SitatyrChatApp wiki.  
 
 ### Índice   
-* [Planning Phase Documents](https://github.com/Victor-Guerra/SitatyrChatApp/wiki/Planning-Documents)
+* [Documentos de la Fase de Planeación](https://github.com/Victor-Guerra/SitatyrChatApp/wiki/Documentos-de-Planeaci%C3%B3n)
