@@ -1,3 +1,7 @@
-Definición del Alcance
-Problema que Soluciona
-Fechas de Inicio y Fin del Proyecto
+#  Sitatyr 
+
+## Definición del Alcance
+
+## Problema que Soluciona
+
+## Políticas del Equipo  
