@@ -21,9 +21,20 @@ Entregables:
 - Plan de Proyecto
 
 ### Segundo Hito - Diseño
+Fecha de entrega: 17 de Noviembre del 2021
+
+Entregables: 
+- Definición de requerimientos
+- Diseño
 
 ### Tercer Hito - Desarrollo
+Fecha de entrega: 29 de Noviembre del 2021
 
+Entregables: 
+- Aplicación
+- Pruebas
+- Reporte Final
+- Video
 
 ## Diagrama de Gantt con las actividades del Proyecto
 
