@@ -39,3 +39,4 @@ Entregables:
 ## Diagrama de Gantt con las actividades del Proyecto
 
 ## Roles de los Integrantes del Proyecto
+#### Mario Márquez
