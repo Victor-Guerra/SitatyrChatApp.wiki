@@ -1,4 +1,4 @@
-Documentor de la fase de Planeación.
+Documentos de la fase de Planeación.
 
 
 * [Carta de Equipo](https://github.com/Victor-Guerra/SitatyrChatApp/wiki/Carta-de-Equipo)  
