@@ -1,0 +1,1 @@
+Documents made during the phase of project planning.
