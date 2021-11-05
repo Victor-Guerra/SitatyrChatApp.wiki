@@ -37,7 +37,7 @@ Entregables:
 - Video
 
 ## Diagrama de Gantt con las actividades del Proyecto
-![Alt text here](images/Diagrma de Gant Proyecto Desarrollo Móvil.svg)
+[Alt text here](images/Diagrma de Gant Proyecto Desarrollo Móvil.svg)
 
 ## Roles de los Integrantes del Proyecto
 #### Erick Giovanni Guzmán Sierra -
