@@ -1,6 +1,6 @@
-#Sitatyr
+# Sitatyr
 
-# Lista de Entregables del Proyecto
+## Lista de Entregables del Proyecto
 - Carta de Equipo
 - Carta de Proyecto
 - Plan de Proyecto
@@ -11,9 +11,9 @@
 - Reporte Final
 - Video
 
-# Definición de 3 Hitos, con sus fechas y entregables
+## Definición de 3 Hitos, con sus fechas y entregables
+### Primer Hito
 
+## Diagrama de Gantt con las actividades del Proyecto
 
-# Diagrama de Gantt con las actividades del Proyecto
-
-# Roles de los Integrantes del Proyecto
+## Roles de los Integrantes del Proyecto
